@@ -5,6 +5,7 @@ All notable changes to Imprompter are recorded here. Dates are YYYY-MM-DD.
 ## [Unreleased]
 
 ### Changed
+- `evals/results-2026-11-26.md` names its Product Hunt inputs by description instead of local folder paths (those images are not in the repo).
 - `README.md` opens with a hero banner and shows the four modes and a real REPLICATE run as images (`docs/images/`).
 
 ## [1.0.1] - 2026-11-26
